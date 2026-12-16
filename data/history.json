@@ -1,7 +1,22 @@
 {
-  "lastUpdate": "2026-12-16T12:03:05.992Z",
-  "totalIssues": 220,
+  "lastUpdate": "2026-12-16T17:43:09.037Z",
+  "totalIssues": 221,
   "issues": [
+    {
+      "issue": "26144",
+      "front": [
+        11,
+        23,
+        24,
+        26,
+        31
+      ],
+      "back": [
+        6,
+        12
+      ],
+      "date": ""
+    },
     {
       "issue": "26143",
       "front": [
